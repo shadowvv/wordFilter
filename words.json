@@ -1,0 +1,15 @@
+{
+  "version": "20250609_v1",
+  "words": [
+    { "word": "傻逼", "category": 1, "level": 3 },
+    { "word": "代练", "category": 2, "level": 2 },
+    { "word": "免费领取", "category": 2, "level": 1 },
+    { "word": "fuck", "category": 1, "level": 2 },
+    { "word": "色情", "category": 4, "level": 3 },
+    { "word": "赌博", "category": 6, "level": 3 },
+    { "word": "外挂", "category": 3, "level": 3 },
+    { "word": "辅助", "category": 3, "level": 2 },
+    { "word": "送金币", "category": 2, "level": 2 },
+    { "word": "加微信", "category": 7, "level": 2 }
+  ]
+}
